@@ -6,21 +6,19 @@ export default function renderSkills() {
     const skillsContainer = document.querySelector('#skills-container');
 
     if (skillsContainer) {
-
-        const cardsHTML = skills.map(skill => `
-  <article class="skill-card">
-    <i class="bi ${skill.logo}"></i>
-    <h3>${skill.name}</h3>
-    <span>${skill.level}</span>
-    <p>${skill.description}</p>
-    <div class="skill-topics">
-      ${skill.topics.map(topic => `
-        <span class="skill-chip">${topic}</span>
-      `).join('')}
-    </div>
-  </article>
-`).join('');
-
-        skillsContainer.innerHTML = cardsHTML;
+      const cardsHTML = skills.map(skill => `
+        <article class="skill-card">
+          <i class="bi ${skill.logo}"></i>
+          <h3>${skill.name}</h3>
+          <span>${skill.level}</span>
+          <p>${skill.description}</p>
+          <div class="skill-topics">
+            ${skill.topics.map(topic => `
+              <span class="skill-chip">${topic}</span>
+            `).join('')}
+          </div>
+        </article>
+      `).join('');
+      skillsContainer.innerHTML = cardsHTML;
     }
 }
