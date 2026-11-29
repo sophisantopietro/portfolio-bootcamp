@@ -6,7 +6,7 @@ export const header = `
         <a href="about.html">About</a>
         <a href="index.html#skills">Skills</a>
         <a href="index.html#cheatsheets">Cheatsheets</a>
-        <a href="index.html#recursos">Recursos</a>
+        <a href="resources.html">Recursos</a>
         <a class="nav-cta" href="contact.html">Contacto</a>
       </nav>
       <div class="header-buttons">

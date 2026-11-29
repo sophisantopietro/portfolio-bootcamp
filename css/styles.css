@@ -531,14 +531,6 @@ h1 {
   padding: 10px 15px;
 }
 
-@media (max-width: 576px) {
-  .logo-main-page {
-    background-color: transparent;
-    color: var(--color-primary);
-    border-radius: 0;
-    padding: 4px 4px;
-  }
-}
 
 /* IMÁGENES */
 
@@ -844,6 +836,70 @@ body[data-cheatsheet] main {
   white-space: pre;
 }
 
+@media (max-width: 576px) {
+  .logo-main-page {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-radius: 0;
+    padding: 4px 4px;
+  }
+
+}
+
+.resource-intro,
+.resources-nav,
+#resources-content {
+  width: 100%;
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* En móvil: lista compacta y estrecha */
+.resource-card-link {
+  margin: 0;
+}
+.resources-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  gap: 2px;
+  max-width: 20rem;
+  margin-top: 10px;
+  margin-bottom: var(--spacing-md);
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.resources-nav a {
+  display: block;
+  justify-self: center;
+  width: fit-content;
+  max-width: 100%;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  color: var(--color-text);
+  background: transparent;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.resource-card-link h2{
+  font-family: var(--principal-font);
+}
+
+.resources-nav a:hover,
+.resources-nav a:focus-visible,
+.resources-nav a.is-active {
+  color: var(--color-white);
+  background-color: var(--color-primary);
+}
+
+
+
 
 /* MEDIAQUERYS TABLET */
 
@@ -950,6 +1006,25 @@ body[data-cheatsheet] main {
     scroll-margin-top: calc(var(--header-height) + 140px);
   }
 
+  .resources-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    max-width: 64rem;
+    margin-top: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+  }
+
+  .resources-nav a {
+    padding: 0.75rem 1rem;
+  }
+
+  .resources-container {
+    margin: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  }
 }
 
 /* MEDIAQUERYS ESCRITORIO */
