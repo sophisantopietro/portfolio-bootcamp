@@ -47,7 +47,69 @@ const skills = [
         level: 'Avanzado',
         description: 'Colaboración, comunicación y adaptación al trabajo en equipo.',
         topics: ['Comunicación', 'Colaboración']
-    }
-];
+    },
+    {
+        logo: 'bi-terminal',
+        name: 'Node.js',
+        level: 'En formación',
+        description: 'Entorno de JavaScript para ejecutar código y crear herramientas del lado del servidor.',
+        topics: ['JavaScript', 'npm', 'Backend']
+    },
+    {
+        logo: 'bi-braces',
+        name: 'Express',
+        level: 'En formación',
+        description: 'Framework para crear rutas y APIs con Node.js.',
+        topics: ['Rutas', 'Middleware', 'APIs']
+    },
+    {
+        logo: 'bi-database',
+        name: 'SQL',
+        level: 'Basico',
+        description: 'Lenguaje para consultar y gestionar bases de datos relacionales.',
+        topics: ['Consultas', 'Tablas', 'Relaciones']
+    },
+    {
+        logo: 'bi-database-fill',
+        name: 'MongoDB',
+        level: 'Basico',
+        description: 'Base de datos NoSQL que organiza la información en documentos.',
+        topics: ['NoSQL', 'Documentos', 'CRUD']
+    },
+    {
+        logo: 'bi-stars',
+        name: 'Astro',
+        level: 'En formación',
+        description: 'Framework para crear sitios web rápidos, especialmente orientados a contenido.',
+        topics: ['Componentes', 'Sitios estáticos', 'Islands']
+    },
+    {
+        logo: 'bi-cloud-arrow-up',
+        name: 'APIs REST',
+        level: 'Basico',
+        description: 'Comunicación entre aplicaciones mediante peticiones HTTP e intercambio de datos.',
+        topics: ['HTTP', 'Endpoints', 'JSON']
+    },
+    {
+        logo: 'bi-filetype-sass',
+        name: 'Sass / SCSS',
+        level: 'Intermedio',
+        description: 'Preprocesador de CSS con funciones como variables, anidación y mixins.',
+        topics: ['Variables', 'Nesting', 'Mixins']
+    },
+    {
+        logo: 'bi-wind',
+        name: 'Tailwind CSS',
+        level: 'En formación',
+        description: 'Framework CSS basado en clases de utilidad para construir interfaces.',
+        topics: ['Utilities', 'Responsive', 'Diseño']
+    },
+    {
+        logo: 'bi-palette',
+        name: 'Figma',
+        level: 'En formación',
+        description: 'Herramienta para diseñar y prototipar interfaces.',
+        topics: ['UI', 'UX', 'Prototipos']
+    }];
 
 export default skills;

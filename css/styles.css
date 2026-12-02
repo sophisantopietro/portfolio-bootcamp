@@ -111,6 +111,43 @@ header {
   background-color: var(--color-secondary);
 }
 
+/* WEATHER WIDGET */
+
+.weather-widget {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+
+  padding: var(--spacing-sm);
+  margin-top: var(--spacing-xs);
+
+  background-color: var(--color-soft);
+  border-radius: 12px;
+}
+
+.weather-widget img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.weather-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.weather-info span:first-child {
+  font-size: var(--font-size-3);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.weather-info span:last-child {
+  font-size: var(--font-size-2);
+  color: var(--color-text);
+}
+
 
 /* FONTS */
 h1,
@@ -369,6 +406,26 @@ h1 {
 .skill-card:hover>i {
   background-color: var(--color-primary);
   color: var(--color-white);
+}
+
+#projects-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+  width: 100%;
+}
+.title-logo-project{
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+.cat-pop-logo {
+  width: 80px;
+  height: 80px;
+  margin-bottom: var(--spacing-xs);
+  border-radius: 50%;
+  font-size: 1.6rem;
+  background-color: var(--color-soft);
 }
 
 .contact {
@@ -859,6 +916,7 @@ body[data-cheatsheet] main {
 .resource-card-link {
   margin: 0;
 }
+
 .resources-nav {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -887,7 +945,8 @@ body[data-cheatsheet] main {
   border-radius: 0;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
-.resource-card-link h2{
+
+.resource-card-link h2 {
   font-family: var(--principal-font);
 }
 
@@ -905,50 +964,10 @@ body[data-cheatsheet] main {
 
 @media (min-width: 576px) {
 
-  .nav-list {
-    display: flex;
-    align-items: center;
-    gap: 0.25rem;
-    margin-left: auto;
-  }
-
-  .nav-list a {
-    padding: 0.5rem 0.75rem;
-    border: none;
-    border-radius: 999px;
-    font-size: 0.95rem;
-    color: var(--color-text);
-  }
-
-  .nav-list a:hover {
-    background-color: transparent;
-    color: var(--color-secondary);
-  }
-
-  .nav-list a[aria-current="page"] {
-    color: var(--color-primary);
-    border-bottom: 2px solid var(--color-secondary);
-    border-radius: 0;
-    background-color: transparent;
-  }
-
-  .nav-list .nav-cta {
-    background-color: var(--color-primary);
-    color: var(--color-white);
-    padding: 0.5rem 1.25rem;
-  }
-
-  .nav-list .nav-cta:hover {
-    background-color: var(--color-secondary);
-    color: var(--color-white);
-  }
-
-  .header-buttons {
-    margin-left: var(--spacing-sm);
-  }
-
-  .hamburger {
-    display: none;
+  .weather-widget {
+    margin-top: 0;
+    margin-left: var(--spacing-xs);
+    padding: 0.4rem 0.8rem;
   }
 
   .contact-buttons {
@@ -958,6 +977,11 @@ body[data-cheatsheet] main {
 
   #skills-container {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #projects-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
   }
 
   /* Navegación visible y sticky */
@@ -1024,6 +1048,55 @@ body[data-cheatsheet] main {
   .resources-container {
     margin: 30px;
     grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  }
+}
+
+@media (min-width: 750px) {
+
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-left: auto;
+  }
+
+  .nav-list a {
+    padding: 0.5rem 0.75rem;
+    border: none;
+    border-radius: 999px;
+    font-size: 0.95rem;
+    color: var(--color-text);
+  }
+
+  .nav-list a:hover {
+    background-color: transparent;
+    color: var(--color-secondary);
+  }
+
+  .nav-list a[aria-current="page"] {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-secondary);
+    border-radius: 0;
+    background-color: transparent;
+  }
+
+  .nav-list .nav-cta {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 0.5rem 1.25rem;
+  }
+
+  .nav-list .nav-cta:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+  }
+
+  .header-buttons {
+    margin-left: var(--spacing-sm);
+  }
+
+  .hamburger {
+    display: none;
   }
 }
 

@@ -8,6 +8,13 @@ export const header = `
         <a href="index.html#cheatsheets">Cheatsheets</a>
         <a href="resources.html">Recursos</a>
         <a class="nav-cta" href="contact.html">Contacto</a>
+        <div id="weather-widget" class="weather-widget">
+          <img id="weather-icon" src="" alt="">
+          <div class="weather-info">
+            <span id="weather-temp"></span>
+            <span id="weather-location"></span>
+          </div>
+        </div>
       </nav>
       <div class="header-buttons">
         <button id="dark-mode-btn" class="dark-mode-btn" aria-label="Botón de modo oscuro" aria-pressed="false">
